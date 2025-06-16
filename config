@@ -1,0 +1,44 @@
+Build Configuration:
+WRLINUX_VERSION      = "10.24.33.10"
+WRLINUX_BRANCH       = "LTS"
+BB_VERSION           = "2.9.0"
+BUILD_SYS            = "x86_64-linux"
+NATIVELSBSTRING      = "universal"
+DISTRO               = "wrlinux"
+DISTRO_VERSION       = "10.24.33.10"
+MACHINE              = "qemux86-64"
+DEFAULTTUNE          = "core2-64"
+TARGET_SYS           = "x86_64-wrs-linux"
+TUNE_FEATURES        = "m64 core2"
+TARGET_FPU           = ""
+lib32:  TARGET_SYS        = "x86_64-wrsmllib32-linux"
+lib32:  TUNE_FEATURES     = "m32 core2"
+wrlinux              
+wrlinux-distro       = "HEAD:a9400d84f6910257b46701316e8848124633ad74"
+meta                 = "HEAD:4b448a3eef3b79b47ccf07365367bc757f120691"
+wr-template          = "HEAD:2588d26c6dcbcfc190e6e4f9ffd1f04a1fe7b05a"
+meta-filesystems     
+meta-gnome           
+meta-initramfs       
+meta-python          
+meta-multimedia      
+meta-networking      
+meta-oe              
+meta-perl            = "HEAD:386884e4dcb6b7575573b6612cc1fecdade5d9c0"
+meta-virtualization  = "HEAD:3235c424c55388dcccedeba2da9bc8cfbb16c0d8"
+meta-webserver       
+meta-xfce            = "HEAD:386884e4dcb6b7575573b6612cc1fecdade5d9c0"
+meta-clang           = "HEAD:fc202b7d6981dfb93b1870bc55400e95dd788393"
+meta-dpdk            = "HEAD:2b03da4eba7b5ffa6dc8dbe79c0413f4989c7b8d"
+meta-anaconda        = "HEAD:2d40186dd02c6ccf931eb7e42ec84b5a5c3e28c4"
+meta-efi-secure-boot 
+meta-encrypted-storage 
+meta-ids             
+meta-integrity       
+meta                 = "HEAD:be443d90d9d46a2fed10031441b61643bddde5c2"
+meta-security        = "HEAD:836e9f322b62966538d891ef5a6c1c1bb2d1d5f0"
+meta-selinux         = "HEAD:96d35c3a161b7f385093828fdebce5975917cdf0"
+meta-signing-key     
+meta-tpm2            = "HEAD:be443d90d9d46a2fed10031441b61643bddde5c2"
+wrlinux-src-dl       = "HEAD:fa9ac07904e2a26c0793a86c089d331ac3878a07"
+local                = "master:30ae362a152af2d9bd070814283a36e42549a3eb"
